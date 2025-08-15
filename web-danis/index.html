@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <title> Web-Bootstrap </title>
+    <link rel="stylesheet" href="asset/css/bootstrap.min.css">
+    <link rel="stylesheet" href="asset/css/myStyle.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Tambahkan aturan ini agar navbar menjadi sticky saat mencapai atas layar */
+        #navbar {
+            position: -webkit-sticky;
+            position: sticky;
+            top: 0;
+            z-index: 1030; /* lebih tinggi dari konten agar selalu terlihat */
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div id="section1" class="container-fluid p-2 bg-secondary text-white text-center body">
+        <pre>
+                <img src="asset/img/pulau2.jpg" alt="pulau2" class="bulat">
+                </pre>
+        <h1>Selamat Datang Di Portofolio Saya</h1>
+        <p></p>
+    </div>
+    <nav id="navbar" class="navbar navbar-expand-sm bg-dark navbar-dark fixed-buttom">
+        <div class="container-fluid">
+            <ul class="navbar-nav">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+                  <div class="collapse navbar-collapse" id="collapsibleNavbar">3
+                <li class="nav-item"></li>
+                <a class="nav-link" href="#section1">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section2">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section3">History</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section4">Skill</a>
+                <li class="nav-item">
+                    <a class="nav-link" href="#section5">Contact</a>
+                </li>
+
+                </li>
+                </div>
+            </ul>
+        </div>
+    </nav>
+
+
+
+
+    <div>
+        
+    
+          <div id="section2" class="container-fluid p-4 ungu text-color text-center">
+            <div class="container mt-3">
+                <h2>About Me</h2>
+                <p>Saya adalah mahasiswa semester 5 dari salah satu universitas yang ada di surakarta yaitu politeknik
+                    atmi surakarta. Saya mengambil jurusan teknik Mekatronika, saya sangat menyukai dunia teknologi
+                    khususnya di bidang pemrograman dan juga otomasi industri. Saya juga sangat menyukai dunia desain. Saya juga sangat menyukai
+                    dunia fotografi.</p>
+                <img src="asset/img/about rev.jpg" class="img-thumbnail" alt="Cinque Terre" width="304" height="236">
+            </div>
+        </div>
+
+
+        <div id="section3">
+            <div class="col p-2 kuning text-white text-center ">
+                <h2>History</h2>
+                <div class="row">
+                    <div class="col-sm-6 text-white p-3 ">
+                        <a target="_blank" href="asset/img/pulau2.jpg">
+                            <img src="asset/img/about.jpg" class="img-thumbnail polaroid" alt="Cinque Terre"
+                                width="304" height="236">
+                        </a>
+                        <h6 class=" text-color selector2">SCHOOL</h6>
+
+                        <P class="text-white">SD dan SMP saya berada di salah satu sekolah negri di wonogiri,Setelah saya
+                            menyelesaikan pendidikan SD dan SMP saya di wionogiri saya melanjutkan bersekolah dengan
+                            tingkat yang lebih tinggi di Surakarta yaitu SMK 5 Surakarta dengan mengambil jurusan otomasi industri, setelah 
+                            saya menyelesaikan pendidikan saya di smk 5 Surakarta saya melanjutkan pendidikan saya di Politeknik ATMI Surakarta dengan mengambil jurusan teknik mekatronika.
+                        </P>
+                    </div>
+                    <div class="col-sm-6  text-white p-3 ">
+                        <a target="_blank" href="asset/img/pulau2.jpg">
+                            <img src="asset/img/hobyrev.jpg" class="img-thumbnail polaroid" alt="Cinque Terre"
+                                width="304" height="236">
+                        </a>
+                        <h6 class=" text-color selector ">HOBY</h6>
+                        <p class="text-white">Hoby saya adalah fotografi, dan desain. Saya sudah mengenal dunia
+                            fotografi sejak saya masih duduk di bangku sekolah menengah pertama. Saya juga sangat
+                            menyukai dunia otomatisasi industri.</p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div id="section4" class="col p-5 transparan text-white text-center ">
+                    <h2>Skill</h2>
+                    <div id="myPlot" style="width:100%; width:100px center"></div>
+
+                    <script>
+                        var data = [{
+                            x: ['Elektronika', 'PLC', '3D Design', 'Pemrograman', 'microcontroller'],
+                            y: [90, 90, 70, 60, 50],
+                            type: 'bar'
+                        }];
+
+                        var layout = {
+                            title: 'Skill Level',
+                            xaxis: {
+                                title: 'Skills'
+                            },
+                            yaxis: {
+                                title: 'Proficiency (%)'
+                            }
+                        };
+
+                        Plotly.newPlot('myPlot', data, layout);
+                    </script>
+
+                </div>
+            </div>
+             <div id="section5" class="col p-5 kuning text-white text-center ">
+                <h2>My Project</h2>
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-4">
+                            <img src="asset/img/project1.jpg" class="img-thumbnail polaroid" alt="Cinque Terre"
+                                width="304" height="236">
+                            <h6 class=" text-color selector pedding1">Project 1</h6>
+                            <p class="text-white">Membuat Control motor dengan plc dan inverter untuk mesin pencacah sampah di tpst cicukang holis.</p>
+             </div>
+                        <div class="col-sm-4">
+                            <img src="asset/img/ptoject2.jpg" class="img-thumbnail polaroid" alt="Cinque Terre"
+                                width="304" height="236">
+                            <h6 class=" text-color selector pedding2">Project 2</h6>
+                            <p class="text-white"> Membuat Robot Roomba untuk membersihkan lantai Menggunakan Arduino.</p>
+                        </div>
+                        <div class="col-sm-4">
+                            <img src="asset/img/project3.jpg" class="img-thumbnail polaroid" alt="Cinque Terre"
+                                width="304" height="236">
+                            <h6 class=" text-color selector pedding3">Project 3</h6>
+                            <p class="text-white"> Membuat Mesin Pemotong tempe otomatis.</p>
+                        </div>
+                    </div>
+            <div id="section5" class="col p-5 bg-dark text-white text-center ">
+                <h2>Contact</h2>
+                <div class="container">
+                    <form action="">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+                        <label for="country">Country</label>
+                        <select id="country" name="country">
+                            <option value="australia">Australia</option>
+                            <option value="canada">Canada</option>
+                            <option value="usa">USA</option>
+                            <option value="usa">Indonesia</option>
+                        </select>
+
+                        <label for="subject">Subject</label>
+                        <textarea id="subject" name="subject" placeholder="Write something.."
+                            style="height:200px"></textarea>
+
+                        <input type="submit" value="Submit">
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
